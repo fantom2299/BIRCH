@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Крестики-нолики | Игра для женщин</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1><i class="fas fa-heart"></i> Крестики-Нолики <i class="fas fa-heart"></i></h1>
+      <p class="subtitle">Игра для умных и стильных женщин с Telegram-уведомлениями</p>
+    </div>
+
+    <div class="config-section">
+      <div class="config-title">
+        <i class="fab fa-telegram"></i> Настройки Telegram-бота
+      </div>
+      <div class="config-inputs">
+        <div class="input-group">
+          <label for="botToken">Токен бота (от @BotFather):</label>
+          <input type="text" id="botToken" placeholder="Введите токен бота...">
+        </div>
+        <div class="input-group">
+          <label for="chatId">Chat ID (ваш ID в Telegram):</label>
+          <input type="text" id="chatId" placeholder="Введите Chat ID...">
+        </div>
+      </div>
+      <button class="test-btn" id="testBotBtn">
+        <i class="fas fa-paper-plane"></i> Тест подключения
+      </button>
+      <div class="config-note">
+        <strong>Как получить данные:</strong><br>
+        1. Создайте бота через @BotFather и получите токен<br>
+        2. Напишите сообщение вашему боту<br>
+        3. Получите Chat ID через: https://api.telegram.org/bot[ВАШ_ТОКЕН]/getUpdates<br>
+        4. Введите данные выше и нажмите "Тест подключения"
+      </div>
+    </div>
+
+    <div class="game-area">
+      <div class="game-info">
+        <div class="player-info player-x">
+          <div class="player-title">Вы (X)</div>
+          <div class="player-symbol">X</div>
+        </div>
+
+        <div class="current-turn" id="currentTurn">Ваш ход</div>
+
+        <div class="player-info player-o">
+          <div class="player-title">Компьютер (O)</div>
+          <div class="player-symbol">O</div>
+        </div>
+      </div>
+
+      <div class="game-board" id="gameBoard">
+        <!-- Игровое поле будет создано с помощью JavaScript -->
+      </div>
+
+      <div class="controls">
+        <button class="restart-btn" id="restartBtn">
+          <i class="fas fa-redo"></i> Новая игра
+        </button>
+        <button class="bot-config" id="botConfig">
+          <i class="fas fa-robot"></i> Уровень сложности
+        </button>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Игра создана специально для женской аудитории 25-40 лет</p>
+    </div>
+  </div>
+
+  <div class="result-overlay" id="resultOverlay">
+    <div class="result-modal" id="resultModal">
+      <div class="result-icon" id="resultIcon"></div>
+      <h2 class="result-title" id="resultTitle"></h2>
+      <div class="promo-code" id="promoCode"></div>
+      <p class="message" id="resultMessage"></p>
+      <button class="close-btn" id="closeResultBtn">Продолжить</button>
+    </div>
+  </div>
+
+  <div class="notification" id="notification">
+    <i class="fas fa-check-circle" id="notificationIcon"></i>
+    <span id="notificationText">Сообщение отправлено в Telegram</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
